@@ -1,5 +1,5 @@
 # ---- Base ----
-FROM python:3.15.0-alpine AS base
+FROM python:3.15.1-alpine AS base
 
 #
 # ---- Dependencies ----
